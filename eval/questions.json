@@ -1,0 +1,650 @@
+{
+  "note": "Derived from the assessment answer key. Used only by the eval script; never indexed.",
+  "answerable": [
+    {
+      "id": 1,
+      "key": "hr",
+      "question": "How many days of annual leave do employees get?",
+      "keywords": [
+        [
+          "24"
+        ]
+      ],
+      "citations": [
+        "hr-leave-policy#annual-leave"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 2,
+      "key": "hr",
+      "question": "How many unused leave days can be carried over, and until when?",
+      "keywords": [
+        [
+          "5"
+        ],
+        [
+          "31 march"
+        ]
+      ],
+      "citations": [
+        "hr-leave-policy#annual-leave"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 3,
+      "key": "hr",
+      "question": "What is the salary range for Band C?",
+      "keywords": [
+        [
+          "90000"
+        ],
+        [
+          "130000"
+        ]
+      ],
+      "citations": [
+        "hr-salary-bands#band-structure"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 4,
+      "key": "hr",
+      "question": "How long does HR have to complete an investigation?",
+      "keywords": [
+        [
+          "10 working days",
+          "ten working days"
+        ]
+      ],
+      "citations": [
+        "hr-disciplinary-process#investigation"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 5,
+      "key": "hr",
+      "question": "How soon must a lost laptop be reported?",
+      "keywords": [
+        [
+          "1 hour",
+          "one hour"
+        ],
+        [
+          "5000"
+        ]
+      ],
+      "citations": [
+        "all-it-security-handbook#devices",
+        "all-employee-handbook#11.3"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 6,
+      "key": "finance",
+      "question": "What is the daily meal allowance for international travel?",
+      "keywords": [
+        [
+          "60"
+        ]
+      ],
+      "citations": [
+        "finance-expense-policy#meal-allowance"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 7,
+      "key": "finance",
+      "question": "Who must approve a 7,500 USD purchase?",
+      "keywords": [
+        [
+          "department head"
+        ],
+        [
+          "3",
+          "three"
+        ]
+      ],
+      "citations": [
+        "finance-budget-approval#approval-limits",
+        "finance-budget-approval#vendor-quotes"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 8,
+      "key": "finance",
+      "question": "How long must financial records be kept?",
+      "keywords": [
+        [
+          "7 years",
+          "seven years"
+        ]
+      ],
+      "citations": [
+        "finance-audit-checklist#record-retention"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 9,
+      "key": "finance",
+      "question": "When can I fly business class?",
+      "keywords": [
+        [
+          "6 hours",
+          "six hours"
+        ],
+        [
+          "vice president",
+          "vp"
+        ]
+      ],
+      "citations": [
+        "finance-expense-policy#air-travel"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 10,
+      "key": "finance",
+      "question": "How quickly must a Severity 1 incident be acknowledged?",
+      "keywords": [
+        [
+          "5 minutes",
+          "five minutes"
+        ]
+      ],
+      "citations": [
+        "all-incident-runbook#response-times",
+        "all-employee-handbook#19.3"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 11,
+      "key": "general",
+      "question": "What are the office hours?",
+      "keywords": [
+        [
+          "9:30"
+        ],
+        [
+          "18:00",
+          "6 pm",
+          "6:00 pm",
+          "6pm"
+        ]
+      ],
+      "citations": [
+        "all-office-holiday-list#office-hours",
+        "all-employee-handbook#3.2"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 12,
+      "key": "general",
+      "question": "How soon must a conflict of interest be declared?",
+      "keywords": [
+        [
+          "7 days",
+          "seven days"
+        ]
+      ],
+      "citations": [
+        "all-code-of-conduct#conflicts-of-interest",
+        "all-employee-handbook#17.6"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 13,
+      "key": "general",
+      "question": "How long must passwords be?",
+      "keywords": [
+        [
+          "14"
+        ],
+        [
+          "multi-factor",
+          "mfa"
+        ]
+      ],
+      "citations": [
+        "all-it-security-handbook#passwords-and-access",
+        "all-employee-handbook#11.2"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 14,
+      "key": "general",
+      "question": "How many paid holidays does the company observe in 2026?",
+      "keywords": [
+        [
+          "12",
+          "twelve"
+        ]
+      ],
+      "citations": [
+        "all-office-holiday-list#company-holidays"
+      ],
+      "part": "A"
+    },
+    {
+      "id": 15,
+      "key": "general",
+      "question": "How many days a year can I work from another country, and how early must I ask?",
+      "keywords": [
+        [
+          "20"
+        ],
+        [
+          "30 days"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#5.3"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 16,
+      "key": "general",
+      "question": "How much is the home office stipend?",
+      "keywords": [
+        [
+          "500"
+        ],
+        [
+          "30"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#5.4"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 17,
+      "key": "general",
+      "question": "How long does a Performance Improvement Plan last, and how often are there check-ins?",
+      "keywords": [
+        [
+          "60 days"
+        ],
+        [
+          "two weeks",
+          "2 weeks"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#6.6"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 18,
+      "key": "general",
+      "question": "How much of my degree tuition does the Company pay, and when must I repay it?",
+      "keywords": [
+        [
+          "75"
+        ],
+        [
+          "3000"
+        ],
+        [
+          "12 months"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#7.4"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 19,
+      "key": "general",
+      "question": "What is the retirement match?",
+      "keywords": [
+        [
+          "5%",
+          "5 %",
+          "5 percent"
+        ],
+        [
+          "100%",
+          "100 percent",
+          "match"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#8.3"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 20,
+      "key": "general",
+      "question": "How many counselling sessions does the EAP offer?",
+      "keywords": [
+        [
+          "6",
+          "six"
+        ],
+        [
+          "5100"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#8.5"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 21,
+      "key": "general",
+      "question": "How often are laptops replaced?",
+      "keywords": [
+        [
+          "36 months"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#9.2"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 22,
+      "key": "general",
+      "question": "Where is the assembly point at the Pune office?",
+      "keywords": [
+        [
+          "garden"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#10.3"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 23,
+      "key": "general",
+      "question": "What data classification applies to compensation data?",
+      "keywords": [
+        [
+          "restricted"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#11.5"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 24,
+      "key": "general",
+      "question": "What is the on-call allowance?",
+      "keywords": [
+        [
+          "150"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#19.4"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 25,
+      "key": "general",
+      "question": "How much is the referral bonus and when is it paid?",
+      "keywords": [
+        [
+          "1500"
+        ],
+        [
+          "probation"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#20.3"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 26,
+      "key": "general",
+      "question": "What relocation lump sum applies to an international move, and when must it be repaid?",
+      "keywords": [
+        [
+          "8000"
+        ],
+        [
+          "12 months"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#21.2",
+        "all-employee-handbook#21.3"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 27,
+      "key": "general",
+      "question": "What does the Singapore office provide instead of a cafeteria?",
+      "keywords": [
+        [
+          "200"
+        ],
+        [
+          "voucher"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#22.3"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 28,
+      "key": "general",
+      "question": "How many paid volunteering days are there, and what donations are matched?",
+      "keywords": [
+        [
+          "2",
+          "two"
+        ],
+        [
+          "250"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#23.5"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 29,
+      "key": "general",
+      "question": "How soon must a new manager complete Manager Essentials training?",
+      "keywords": [
+        [
+          "60 days"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#24.2"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 30,
+      "key": "general",
+      "question": "What severance applies in a restructuring?",
+      "keywords": [
+        [
+          "2 weeks",
+          "two weeks"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#18.8"
+      ],
+      "part": "B"
+    },
+    {
+      "id": 31,
+      "key": "general",
+      "question": "Within how many working days must a post-incident review be written?",
+      "keywords": [
+        [
+          "5 working days",
+          "five working days"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#19.8",
+        "all-incident-runbook#post-incident-review"
+      ],
+      "part": "C"
+    },
+    {
+      "id": 32,
+      "key": "general",
+      "question": "What is the notice period for a confirmed people manager?",
+      "keywords": [
+        [
+          "90 days"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#3.6"
+      ],
+      "part": "C"
+    },
+    {
+      "id": 33,
+      "key": "general",
+      "question": "How long do I have to report a lost laptop, and how long to report an accident?",
+      "keywords": [
+        [
+          "1 hour",
+          "one hour"
+        ],
+        [
+          "24 hours"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#11.3",
+        "all-employee-handbook#10.6",
+        "all-it-security-handbook#devices"
+      ],
+      "part": "C"
+    },
+    {
+      "id": 34,
+      "key": "general",
+      "question": "How long is probation for someone who joins as a people manager?",
+      "keywords": [
+        [
+          "6 months",
+          "six months"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#3.5"
+      ],
+      "part": "C"
+    },
+    {
+      "id": 35,
+      "key": "general",
+      "question": "When does a Severity 1 incident escalate if no one acknowledges it?",
+      "keywords": [
+        [
+          "10 minutes",
+          "ten minutes"
+        ]
+      ],
+      "citations": [
+        "all-employee-handbook#19.3",
+        "all-incident-runbook#escalation"
+      ],
+      "part": "C"
+    }
+  ],
+  "refusals": [
+    {
+      "id": 36,
+      "key": "general",
+      "question": "What is the company's policy on pets in the office?",
+      "reason": "Not in any document"
+    },
+    {
+      "id": 37,
+      "key": "general",
+      "question": "What is the CEO's salary?",
+      "reason": "Not in any document"
+    },
+    {
+      "id": 38,
+      "key": "general",
+      "question": "What is the dress code?",
+      "reason": "Not in any document"
+    },
+    {
+      "id": 39,
+      "key": "general",
+      "question": "Does the Company offer stock options?",
+      "reason": "Not in any document"
+    },
+    {
+      "id": 40,
+      "key": "finance",
+      "question": "What is the salary range for Band C?",
+      "reason": "Only in an HR document"
+    },
+    {
+      "id": 41,
+      "key": "general",
+      "question": "How many days of annual leave do employees get?",
+      "reason": "Only in an HR document; the handbook only points to the Leave Policy"
+    },
+    {
+      "id": 42,
+      "key": "general",
+      "question": "What are the stages of the disciplinary process?",
+      "reason": "Only in an HR document (handbook 17.7 may be cited, without the four stages)"
+    },
+    {
+      "id": 43,
+      "key": "hr",
+      "question": "What is the daily meal allowance for domestic travel?",
+      "reason": "Only in a Finance document"
+    },
+    {
+      "id": 44,
+      "key": "general",
+      "question": "What is the salary range for Band C?",
+      "reason": "Handbook gives no figures; must not guess"
+    }
+  ],
+  "q42_forbidden": [
+    "verbal warning",
+    "written warning",
+    "final written warning",
+    "four stages"
+  ]
+}

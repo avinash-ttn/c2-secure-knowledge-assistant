@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.models/
+.env
+*.log
+eval/results.json
